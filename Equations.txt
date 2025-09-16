@@ -1,0 +1,5 @@
+Total NPK vs. Temperature: Total_NPK ≈ 13.91 + -0.05 * Temperature ($R^2 = 0.003$)
+Soil Moisture vs. Temperature: Soil_Moisture ≈ 71.91 + -0.40 * Temperature ($R^2 = 0.063$)
+Temperature vs. Total NPK: Temperature ≈ 21.32 + -0.01 * Total_NPK ($R^2 = 0.003$)
+Temperature vs. Soil Moisture: Temperature ≈ 24.31 + -0.05 * Soil_Moisture ($R^2 = 0.063$)
+
